@@ -2,7 +2,7 @@
 """Writes the one-line 1-star review of Planet Earth to /output/entry.txt."""
 import os
 
-ENTRY = "71% ocean and the water still tastes like dinosaur pee. One star, would not recommend."
+ENTRY = "★☆☆☆☆ 71% ocean and the drinking water still tastes filtered through a dinosaur kidney. Would not visit again."
 
 
 def main() -> None:
